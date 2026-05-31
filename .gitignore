@@ -1,0 +1,8 @@
+# 忽略所有小说文本文件，避免版权问题
+*.txt
+
+# 但保留数据文件 CSV 和图表 PNG
+!jianghu_drift.csv
+!README.md
+!*.py
+!chushi_index.png
